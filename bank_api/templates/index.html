@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Bank Management System</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+<h1>Bank Management System</h1>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Create Customer</h2>
+
+<input id="name" placeholder="Name">
+<input id="email" placeholder="Email">
+<input id="phone" placeholder="Phone">
+
+<button onclick="createCustomer()">Create</button>
+
+</div>
+
+<div class="card">
+
+<h2>Create Account</h2>
+
+<input id="customer_id" placeholder="Customer ID">
+<input id="account_type" placeholder="Account Type">
+
+<button onclick="createAccount()">Create</button>
+
+</div>
+
+<div class="card">
+
+<h2>Deposit</h2>
+
+<input id="dep_account" placeholder="Account No">
+<input id="dep_amount" placeholder="Amount">
+
+<button onclick="deposit()">Deposit</button>
+
+</div>
+
+<div class="card">
+
+<h2>Withdraw</h2>
+
+<input id="with_account" placeholder="Account No">
+<input id="with_amount" placeholder="Amount">
+
+<button onclick="withdraw()">Withdraw</button>
+
+</div>
+
+<div class="card">
+
+<h2>All Customers</h2>
+
+<button onclick="loadCustomers()">Load Customers</button>
+
+<table id="customersTable">
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+</tr>
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>All Accounts</h2>
+
+<button onclick="loadAccounts()">Load Accounts</button>
+
+<table id="accountsTable">
+<tr>
+<th>Account</th>
+<th>Customer</th>
+<th>Type</th>
+<th>Balance</th>
+</tr>
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>All Transactions</h2>
+
+<button onclick="loadTransactions()">Load Transactions</button>
+
+<table id="transactionsTable">
+<tr>
+<th>ID</th>
+<th>Account</th>
+<th>Type</th>
+<th>Amount</th>
+<th>Time</th>
+</tr>
+</table>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
