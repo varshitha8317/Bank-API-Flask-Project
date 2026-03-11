@@ -23,7 +23,7 @@ def create_app():
     # Database Configuration
     # ---------------------------
 
-    app.config["SQLALCHEMY_DATABASE_URI"] = "mysql+pymysql://root:Varshitha%40123@localhost:3306/bank_db"
+    app.config["SQLALCHEMY_DATABASE_URI"] = "mysql+pymysql://bankuser:StrongPassword123@localhost:3306/bank_db"
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
     # Initialize DB
