@@ -23,7 +23,8 @@ def create_app():
     # Database Configuration
     # ---------------------------
 
-    app.config["SQLALCHEMY_DATABASE_URI"] = "mysql+pymysql://bankuser:StrongPassword123@localhost:3306/bank_db"
+   
+    app.config["SQLALCHEMY_DATABASE_URI"] = "mysql+pymysql://admin:varsha8317492510@bank-db.c7gwuekgabkb.ap-south-1.rds.amazonaws.com:3306/bank_db"
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
     # Initialize DB
